@@ -1,0 +1,33 @@
+[
+  {
+    "timestamp": "2024-06-03 14:22:15.342",
+    "level": "INFO",
+    "tag": "EPS-Transaction",
+    "TerminalID": "1234567890",
+    "TxnID": "ABCD1234EFGH5678",
+    "CardType": "VISA",
+    "Amount": "45.67",
+    "Currency": "USD",
+    "ResponseCode": "00",
+    "ApprovalCode": "123456",
+    "HostResponse": "APPROVED",
+    "BatchNumber": "20240603-001",
+    "Sequence": "000123",
+    "MerchantID": "MER-987654321"
+  },
+  {
+    "timestamp": "2024-06-03 15:10:52.891",
+    "level": "WARN",
+    "tag": "EPS-Transaction",
+    "TerminalID": "1234567890",
+    "TxnID": "ZXCV9876QWER4321",
+    "CardType": "MASTERCARD",
+    "Amount": "80.00",
+    "Currency": "USD",
+    "ResponseCode": "51",
+    "HostResponse": "DECLINED - INSUFFICIENT FUNDS",
+    "BatchNumber": "20240603-001",
+    "Sequence": "000124",
+    "MerchantID": "MER-987654321"
+  }
+]

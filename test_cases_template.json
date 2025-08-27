@@ -1,0 +1,16 @@
+[
+  {
+    "CaseID": "TC-001",
+    "TxnID": "ABCD1234EFGH5678",
+    "ExpectedResponseCode": "00",
+    "ExpectedOutcome": "APPROVED",
+    "ExpectedAmount": "45.67"
+  },
+  {
+    "CaseID": "TC-002",
+    "Sequence": "000124",
+    "ExpectedResponseCode": "51",
+    "ExpectedOutcome": "DECLINED - INSUFFICIENT FUNDS",
+    "ExpectedAmount": "80.00"
+  }
+]
